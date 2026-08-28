@@ -11,6 +11,9 @@
 </head>
 <body>
 
+<a href="#shop" class="skip-link">Skip to shop</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
 <canvas id="dot-canvas" aria-hidden="true"></canvas>
 <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
@@ -29,6 +32,9 @@
   </div>
   <button class="icon-btn" id="themeBtn" aria-label="Toggle light/dark mode">
     <svg id="themeIconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+  </button>
+  <button class="icon-btn" id="ordersBtn" aria-label="Order history">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path><rect x="9" y="3" width="6" height="4" rx="1"></rect><path d="M9 12h6M9 16h6"></path></svg>
   </button>
   <button class="icon-btn" id="wishlistBtn" aria-label="Open wishlist, 0 items">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path></svg>
@@ -77,6 +83,8 @@
       <button class="chip" data-filter="saleOnly">On sale</button>
       <button class="chip" data-filter="wishlistOnly">Wishlist</button>
     </div>
+    <button class="chip chip-ghost" id="clearFiltersBtn" hidden>Clear filters ✕</button>
+    <button class="chip chip-ghost" id="compareToggleBtn">Compare</button>
     <div class="view-toggle" id="viewToggle">
       <button data-view="grid" class="is-active" aria-label="Grid view"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg></button>
       <button data-view="list" aria-label="List view"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M3 6h.01"></path><path d="M3 12h.01"></path><path d="M3 18h.01"></path></svg></button>
@@ -93,7 +101,10 @@
     <div class="shop-main">
       <div class="shop-head">
         <h2 id="shopHeading">All objects</h2>
-        <p class="shop-count" id="shopCount"></p>
+        <div class="shop-head-right">
+          <p class="shop-count" id="shopCount"></p>
+          <button class="btn-add-all" id="addAllBtn">Add all to bag</button>
+        </div>
       </div>
       <div class="grid" id="productGrid"></div>
       <p class="no-results" id="noResults" hidden>Nothing matches those filters. Try clearing a few.</p>
@@ -190,6 +201,11 @@
         <span>Loyalty points</span>
         <span class="loyalty-badge" id="loyaltyBadge">0 pts</span>
       </div>
+      <div class="settings-row">
+        <span>Your wishlist</span>
+        <button class="link-btn" id="shareWishlistBtn">Share as text</button>
+      </div>
+      <p class="kbd-hint">Tip: press <kbd>1</kbd>–<kbd>6</kbd> to jump categories, <kbd>/</kbd> to search, arrow keys to browse the grid.</p>
     </div>
   </div>
 </footer>
@@ -231,10 +247,47 @@
     <div class="cart-line" id="discountLine" hidden><span>Discount</span><span id="cartDiscount">-$0</span></div>
     <div class="cart-line"><span>Shipping</span><span id="cartShipping">$0</span></div>
     <div class="cart-line cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+    <p class="loyalty-preview" id="loyaltyPreview"></p>
     <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout (demo)</button>
+    <div class="cart-utility-row">
+      <button class="link-btn" id="printCartBtn">Print summary</button>
+      <button class="link-btn" id="copyCartBtn">Copy as text</button>
+    </div>
     <p class="cart-note">This is a front-end demo — nothing is saved or charged. Refresh the page and your bag empties.</p>
   </div>
 </aside>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>
+</button>
+
+<div class="compare-bar" id="compareBar" hidden>
+  <span id="compareCount">0 selected</span>
+  <div class="compare-bar-actions">
+    <button class="btn btn-ghost" id="compareClearBtn">Clear</button>
+    <button class="btn btn-primary" id="compareViewBtn">Compare</button>
+  </div>
+</div>
+<div class="compare-overlay" id="compareOverlay">
+  <div class="compare-panel" id="comparePanel" role="dialog" aria-modal="true"></div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<div class="orders-overlay" id="ordersOverlay">
+  <div class="orders-panel" id="ordersPanel" role="dialog" aria-modal="true">
+    <div class="orders-head">
+      <h3>Order history</h3>
+      <button id="ordersClose" aria-label="Close">✕</button>
+    </div>
+    <div class="orders-list" id="ordersList"></div>
+  </div>
+</div>
+
+<div id="printArea" class="print-only"></div>
 
 <div class="toast-stack" id="toastStack" aria-live="polite"></div>
 

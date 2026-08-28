@@ -25,17 +25,17 @@ function productGallery(p) {
 }
 
 const PRODUCTS = [
-  { id: "p1",  cat: "audio",    name: "Halo Earbuds",        price: 149, badge: "New",  images: ["images/halo-earbuds-1.jpg"], rating: 4.6, reviewCount: 128, stock: 14, onSale: false, desc: "Open-ear buds tuned for all-day wear, with a charging case that doubles as a stand.", specs: { "Battery": "32 hrs total", "Weight": "4.2g each", "Driver": "11mm titanium", "Water rating": "IPX4" } },
+  { id: "p1",  cat: "audio",    name: "Halo Earbuds",        price: 149, badge: "New",  images: ["images/halo-earbuds-1.jpg"], rating: 4.6, reviewCount: 128, stock: 14, onSale: false, tags: ["Best seller"], desc: "Open-ear buds tuned for all-day wear, with a charging case that doubles as a stand.", specs: { "Battery": "32 hrs total", "Weight": "4.2g each", "Driver": "11mm titanium", "Water rating": "IPX4" } },
   { id: "p2",  cat: "audio",    name: "Column Speaker",      price: 289, badge: null,   images: ["images/column-speaker-pink.jpg", "images/column-speaker-blue.jpg"], rating: 4.4, reviewCount: 76, stock: 6, onSale: true, originalPrice: 329, desc: "A single driver column that fills a room evenly without a subwoofer taking up floor space.", specs: { "Output": "84dB peak", "Input": "Wi-Fi & line-in", "Height": "68cm", "Finish": "Brushed steel" } },
   { id: "p3",  cat: "wearable", name: "Field Watch",         price: 219, badge: "New",  images: ["images/field-watch-1.jpg", "images/field-watch-2.jpg", "images/field-watch-3.jpg"], rating: 4.8, reviewCount: 203, stock: 9, onSale: false, desc: "Mechanical movement, sapphire glass, and a case that's meant to pick up a few scratches.", specs: { "Movement": "Automatic", "Case": "38mm titanium", "Water rating": "100m", "Strap": "Interchangeable" } },
   { id: "p4",  cat: "wearable", name: "Signal Ring",         price: 99,  badge: null,   images: ["images/signal-ring-1.jpg"], rating: 4.3, reviewCount: 54, stock: 3, onSale: false, desc: "Tracks sleep and recovery without a screen to check. Syncs quietly in the background.", specs: { "Battery": "6 days", "Sizes": "5–13", "Material": "Titanium", "Sensors": "HR, temp, motion" } },
   { id: "p5",  cat: "smart",    name: "Presence Sensor",     price: 59,  badge: null,   images: ["images/presence-sensor-1.jpg", "images/presence-sensor-2.jpg"], rating: 4.5, reviewCount: 91, stock: 22, onSale: false, desc: "One sensor per room replaces four separate gadgets — motion, light, temperature and humidity.", specs: { "Range": "8m radius", "Power": "USB-C", "Connectivity": "Thread", "Setup time": "Under 2 min" } },
   { id: "p6",  cat: "smart",    name: "Door Latch",          price: 179, badge: "New",  images: ["images/door-latch-1.jpg", "images/door-latch-2.jpg", "images/door-latch-3.jpg"], rating: 4.2, reviewCount: 47, stock: 11, onSale: true, originalPrice: 209, desc: "Keeps your existing key working while adding keypad and app entry for guests.", specs: { "Battery": "12 months", "Install": "No rewiring", "Backup": "Physical key", "App": "iOS & Android" } },
   { id: "p7",  cat: "lighting", name: "Arc Lamp",            price: 129, badge: null,   images: ["images/arc-lamp-1.jpg", "images/arc-lamp-2.jpg", "images/arc-lamp-3.jpg", "images/arc-lamp-4.jpg", "images/arc-lamp-5.jpg"], rating: 4.7, reviewCount: 65, stock: 8, onSale: false, desc: "One continuous bend of brushed aluminium, dimmable by touch along the arm itself.", specs: { "Bulb": "Integrated LED", "Colour temp": "2700–4000K", "Base": "Weighted steel", "Cable": "2.4m fabric" } },
-  { id: "p8",  cat: "lighting", name: "Edge Panel",          price: 89,  badge: null,   rating: 4.1, reviewCount: 33, stock: 17, onSale: false, desc: "A slim light panel that mounts flush to a wall or leans against one, your choice.", specs: { "Size": "40 x 20cm", "Mount": "Wall or freestand", "Control": "App + physical dim", "Power": "12W" } },
-  { id: "p9",  cat: "seating",  name: "Recline Chair",       price: 649, badge: "New",  images: ["images/recline-chair-1.jpg", "images/recline-chair-2.jpg", "images/recline-chair-3.jpg", "images/recline-chair-4.jpg", "images/recline-chair-5.jpg"], rating: 4.9, reviewCount: 142, stock: 4, onSale: false, desc: "A lounge chair built around a single steel frame, upholstered in a weave that gets softer with use.", specs: { "Frame": "Powder-coated steel", "Seat width": "58cm", "Upholstery": "Recycled wool blend", "Weight limit": "150kg" } },
+  { id: "p8",  cat: "lighting", name: "Edge Panel",          price: 89,  badge: null,   rating: 4.1, reviewCount: 33, stock: 17, onSale: false, tags: ["Slim profile"], desc: "A slim light panel that mounts flush to a wall or leans against one, your choice.", specs: { "Size": "40 x 20cm", "Mount": "Wall or freestand", "Control": "App + physical dim", "Power": "12W" } },
+  { id: "p9",  cat: "seating",  name: "Recline Chair",       price: 649, badge: "New",  images: ["images/recline-chair-1.jpg", "images/recline-chair-2.jpg", "images/recline-chair-3.jpg", "images/recline-chair-4.jpg", "images/recline-chair-5.jpg"], rating: 4.9, reviewCount: 142, stock: 4, onSale: false, tags: ["Handmade", "Limited run"], desc: "A lounge chair built around a single steel frame, upholstered in a weave that gets softer with use.", specs: { "Frame": "Powder-coated steel", "Seat width": "58cm", "Upholstery": "Recycled wool blend", "Weight limit": "150kg" } },
   { id: "p10", cat: "seating",  name: "Stool Set of Two",    price: 259, badge: null,   images: ["images/stool-1.jpg", "images/stool-2.jpg", "images/stool-3.jpg", "images/stool-4.jpg"], rating: 4.5, reviewCount: 88, stock: 19, onSale: true, originalPrice: 299, desc: "A pair of counter-height stools built around a solid wood frame — pick the upholstered boucle top or the all-wood seat.", specs: { "Material": "Solid walnut / oak", "Height": "65cm seat", "Set of": "2 stools", "Finish": "Natural or dark walnut" } },
-  { id: "p11", cat: "surfaces", name: "Ridge Table",         price: 549, badge: null,   images: ["images/ridge-table-1.jpg", "images/ridge-table-2.jpg", "images/ridge-table-3.jpg", "images/ridge-table-4.jpg", "images/ridge-table-5.jpg"], rating: 4.6, reviewCount: 57, stock: 7, onSale: false, desc: "A dining table built on a fluted, ridge-carved pedestal base — round or oval top, in oak, walnut, or a matte black finish.", specs: { "Top": "Solid oak or walnut", "Base": "Fluted pedestal", "Shape": "Round or oval", "Seats": "4–6" } },
+  { id: "p11", cat: "surfaces", name: "Ridge Table",         price: 549, badge: null,   images: ["images/ridge-table-1.jpg", "images/ridge-table-2.jpg", "images/ridge-table-3.jpg", "images/ridge-table-4.jpg", "images/ridge-table-5.jpg"], rating: 4.6, reviewCount: 57, stock: 7, onSale: false, tags: ["Handmade", "Made to order"], desc: "A dining table built on a fluted, ridge-carved pedestal base — round or oval top, in oak, walnut, or a matte black finish.", specs: { "Top": "Solid oak or walnut", "Base": "Fluted pedestal", "Shape": "Round or oval", "Seats": "4–6" } },
   { id: "p12", cat: "surfaces", name: "Modular Shelf",       price: 319, badge: "New",  images: ["images/modular-shelf-1.jpg", "images/modular-shelf-2.jpg", "images/modular-shelf-3.jpg", "images/modular-shelf-4.jpg", "images/modular-shelf-5.jpg"], rating: 4.4, reviewCount: 39, stock: 12, onSale: false, desc: "A walnut-veneer shelving system with glass-front cabinet units and open shelving that combine into a wall of storage.", specs: { "Units": "Open shelf + glass cabinet", "Material": "Walnut veneer", "Doors": "Tempered glass", "Assembly": "Modular, tool-free stacking" } },
 ];
 
@@ -60,12 +60,41 @@ function money(n) {
   return `${c.symbol}${val.toLocaleString("en-US")}`;
 }
 
+/* Animates an element's displayed number from its current value to a new
+   one (used for cart totals and loyalty points). Skips the animation
+   entirely if the user has requested reduced motion. */
+function animateNumber(el, toRaw, formatFn) {
+  if (!el) return;
+  const from = Number(el.dataset.rawValue || 0);
+  const to = toRaw;
+  el.dataset.rawValue = to;
+  if (prefersReducedMotion || from === to) {
+    el.textContent = formatFn(to);
+    return;
+  }
+  const duration = 450;
+  const start = performance.now();
+  function tick(now) {
+    const t = Math.min(1, (now - start) / duration);
+    const eased = 1 - Math.pow(1 - t, 3);
+    const current = from + (to - from) * eased;
+    el.textContent = formatFn(current);
+    if (t < 1) requestAnimationFrame(tick);
+    else el.textContent = formatFn(to);
+  }
+  requestAnimationFrame(tick);
+}
+
 /* ---------- 3. state ---------- */
+const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 const state = {
   activeCat: "all",
   cart: [],          // [{ id, qty, giftWrap }]
   savedLater: [],     // [id]
   wishlist: new Set(),
+  compare: new Set(),
+  orders: [],         // [{ orderId, date, items: [{name, qty, price}], total }]
   recentlyViewed: [], // [id]
   recentSearches: [],
   search: "",
@@ -77,6 +106,7 @@ const state = {
   giftWrap: false,
   loyaltyPoints: 0,
   currentSection: "shop",
+  gridPaintedOnce: false,
 };
 
 function svgIcon(name) {
@@ -120,6 +150,7 @@ function toast(message, opts = {}) {
 
 /* ---------- 5. confetti ---------- */
 function confettiBurst(x, y) {
+  if (prefersReducedMotion) return;
   const colors = ["#7c5cff", "#22d3ee", "#ff6cab"];
   for (let i = 0; i < 12; i++) {
     const p = document.createElement("div");
@@ -199,16 +230,25 @@ function renderGrid() {
   countEl.textContent = `${items.length} item${items.length === 1 ? "" : "s"}`;
   noResults.hidden = items.length !== 0;
 
+  // Only the very first real paint gets the scroll-reveal entrance animation.
+  // Re-renders triggered by typing in search or toggling a filter render the
+  // cards already visible, instead of replaying the fade-in on every keystroke.
+  const skipEntranceAnim = state.gridPaintedOnce;
+
   grid.innerHTML = items
     .map((p) => {
       const badges = [p.badge, p.onSale ? "Sale" : null].filter(Boolean);
       const lowStock = p.stock <= 5;
       const wished = state.wishlist.has(p.id);
+      const compared = state.compare.has(p.id);
+      const revealAttr = skipEntranceAnim ? "" : "data-reveal";
+      const visibleClass = skipEntranceAnim ? "is-visible" : "";
       return `
-    <article class="card" data-id="${p.id}" data-reveal>
+    <article class="card ${visibleClass}" data-id="${p.id}" ${revealAttr} tabindex="-1">
       <div class="card-visual" style="background:${cardGradient(p.cat)}">
         <div class="badge-stack">${badges.map((b) => `<span class="card-badge ${b === "Sale" ? "sale" : ""}">${b}</span>`).join("")}</div>
         <button class="wish-btn ${wished ? "is-active" : ""}" data-wish="${p.id}" aria-label="Toggle wishlist for ${p.name}">${svgIcon("heart")}</button>
+        <button class="compare-check ${compared ? "is-active" : ""}" data-compare="${p.id}" aria-label="Add ${p.name} to compare" title="Compare">＋</button>
         <img src="${productImg(p, 500, 500)}" alt="${p.name}" loading="lazy">
       </div>
       <div class="card-body">
@@ -216,12 +256,16 @@ function renderGrid() {
         <h3 class="card-name">${p.name}</h3>
         <div class="card-rating"><span class="stars">${starString(p.rating)}</span><span>${p.rating} (${p.reviewCount})</span></div>
         ${lowStock ? `<p class="card-stock">Only ${p.stock} left</p>` : ""}
+        ${p.onSale ? `<p class="sale-countdown" data-countdown="${p.id}"></p>` : ""}
         <div class="card-foot">
           <div class="price-row">
             <span class="card-price">${money(p.price)}</span>
             ${p.onSale ? `<span class="card-price-old">${money(p.originalPrice)}</span>` : ""}
           </div>
-          <button class="card-add" data-add="${p.id}" aria-label="Add ${p.name} to cart">${svgIcon("plus")}</button>
+          <div class="card-actions">
+            <button class="card-add" data-add="${p.id}" aria-label="Add ${p.name} to cart">${svgIcon("plus")}</button>
+            <button class="card-add" data-cardshare="${p.id}" aria-label="Copy link to ${p.name}" title="Copy link">${svgIcon("share")}</button>
+          </div>
         </div>
       </div>
     </article>`;
@@ -230,8 +274,20 @@ function renderGrid() {
 
   grid.querySelectorAll(".card").forEach((card) => {
     card.addEventListener("click", (e) => {
-      if (e.target.closest("[data-add]") || e.target.closest("[data-wish]")) return;
+      if (e.target.closest("[data-add]") || e.target.closest("[data-wish]") || e.target.closest("[data-compare]") || e.target.closest("[data-cardshare]")) return;
       openModal(card.dataset.id);
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.target.closest("button")) openModal(card.dataset.id);
+    });
+  });
+  grid.querySelectorAll("[data-cardshare]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const p = PRODUCTS.find((x) => x.id === btn.dataset.cardshare);
+      const fakeLink = `https://node-shop.example/product/${p.id}`;
+      if (navigator.clipboard) navigator.clipboard.writeText(fakeLink).catch(() => {});
+      toast(`Link to ${p.name} copied`);
     });
   });
   grid.querySelectorAll("[data-add]").forEach((btn) => {
@@ -248,8 +304,16 @@ function renderGrid() {
       toggleWishlist(btn.dataset.wish);
     });
   });
+  grid.querySelectorAll("[data-compare]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleCompare(btn.dataset.compare);
+    });
+  });
 
-  observeReveal();
+  if (grid.querySelector(".card")) grid.querySelector(".card").setAttribute("tabindex", "0");
+  updateSaleCountdowns();
+  if (!skipEntranceAnim) { observeReveal(); state.gridPaintedOnce = true; }
 }
 
 function renderSkeletonGrid() {
@@ -270,6 +334,64 @@ function toggleWishlist(id) {
   }
   document.getElementById("wishlistCount").textContent = state.wishlist.size;
   renderGrid();
+}
+
+/* ---------- 9b. compare tool ---------- */
+function toggleCompare(id) {
+  if (state.compare.has(id)) {
+    state.compare.delete(id);
+  } else {
+    if (state.compare.size >= 3) {
+      toast("You can compare up to 3 objects at a time");
+      return;
+    }
+    state.compare.add(id);
+  }
+  renderGrid();
+  renderCompareBar();
+}
+function renderCompareBar() {
+  const bar = document.getElementById("compareBar");
+  const countEl = document.getElementById("compareCount");
+  if (state.compare.size === 0) { bar.hidden = true; return; }
+  bar.hidden = false;
+  countEl.textContent = `${state.compare.size} selected`;
+}
+function renderComparePanel() {
+  const ids = Array.from(state.compare);
+  const products = ids.map((id) => PRODUCTS.find((p) => p.id === id)).filter(Boolean);
+  const panel = document.getElementById("comparePanel");
+  if (products.length === 0) {
+    panel.innerHTML = `<p class="orders-empty">Pick a couple of objects using the ＋ button on their cards to compare them here.</p>`;
+    return;
+  }
+  const allSpecKeys = Array.from(new Set(products.flatMap((p) => Object.keys(p.specs))));
+  panel.innerHTML = `
+    <button class="compare-close" id="compareCloseBtn" aria-label="Close">✕</button>
+    <p class="toc-label">Comparing ${products.length} object${products.length === 1 ? "" : "s"}</p>
+    <table class="compare-table">
+      <tr><th>Object</th>${products.map((p) => `<td><img src="${productImg(p, 100, 100)}" alt="${p.name}"><b>${p.name}</b></td>`).join("")}</tr>
+      <tr><th>Price</th>${products.map((p) => `<td>${money(p.price)}</td>`).join("")}</tr>
+      <tr><th>Rating</th>${products.map((p) => `<td>${starString(p.rating)} (${p.reviewCount})</td>`).join("")}</tr>
+      ${allSpecKeys.map((key) => `<tr><th>${key}</th>${products.map((p) => `<td>${p.specs[key] || "—"}</td>`).join("")}</tr>`).join("")}
+    </table>
+  `;
+  document.getElementById("compareCloseBtn").addEventListener("click", closeComparePanel);
+}
+function openComparePanel() {
+  renderComparePanel();
+  document.getElementById("compareOverlay").classList.add("is-open");
+}
+function closeComparePanel() {
+  document.getElementById("compareOverlay").classList.remove("is-open");
+}
+
+/* ---------- 9c. sale countdown on cards ---------- */
+function updateSaleCountdowns() {
+  document.querySelectorAll("[data-countdown]").forEach((el) => {
+    const remaining = FLASH_SALE_END - Date.now();
+    el.textContent = remaining > 0 ? `Sale ends in ${fmtCountdown(remaining)}` : "Sale ended";
+  });
 }
 
 /* ---------- 10. product modal ---------- */
@@ -295,11 +417,13 @@ function openModal(id) {
       <div class="modal-thumbs" id="modalThumbs">
         ${gallery.map((src, i) => `<button class="modal-thumb ${i === 0 ? "is-active" : ""}" data-thumb="${i}" aria-label="View ${p.name} option ${i + 1}"><img src="${src}" alt=""></button>`).join("")}
       </div>` : ""}
+      ${p.tags && p.tags.length ? `<div class="tag-pills">${p.tags.map((t) => `<span class="tag-pill">${t}</span>`).join("")}</div>` : ""}
       <p class="card-cat">${CATEGORIES[p.cat].label}</p>
       <h3>${p.name}</h3>
       <div class="modal-rating"><span class="stars">${starString(p.rating)}</span><span>${p.rating} · ${p.reviewCount} reviews</span></div>
       <p class="desc">${p.desc}</p>
       ${p.stock <= 5 ? `<p class="modal-stock">Only ${p.stock} left in stock</p>` : ""}
+      <p class="modal-stock" style="color: var(--cyan);">Estimated delivery: ${estimateDelivery()}</p>
       <div class="specs">
         ${Object.entries(p.specs).map(([k, v]) => `<div class="spec"><b>${k}</b>${v}</div>`).join("")}
       </div>
@@ -326,6 +450,7 @@ function openModal(id) {
     </div>
     <div class="modal-cta">
       <button class="btn btn-primary" id="modalAddBtn">Add to bag — ${money(p.price)}</button>
+      <button class="btn btn-ghost" id="modalBuyNowBtn">Buy now</button>
       <button class="wish-btn share-btn ${wished ? "is-active" : ""}" id="modalWishBtn" aria-label="Toggle wishlist">${svgIcon("heart")}</button>
       <button class="share-btn" id="modalShareBtn" aria-label="Share this product">${svgIcon("share")}</button>
     </div>
@@ -338,6 +463,13 @@ function openModal(id) {
     closeModal();
     openCart();
   });
+  document.getElementById("modalBuyNowBtn").addEventListener("click", () => {
+    addToCart(p.id);
+    closeModal();
+    openCart();
+    toast("Skipping straight to checkout…", { duration: 1800 });
+    setTimeout(() => document.getElementById("checkoutBtn").click(), 500);
+  });
   document.getElementById("modalWishBtn").addEventListener("click", (e) => {
     toggleWishlist(p.id);
     e.currentTarget.classList.toggle("is-active");
@@ -347,6 +479,7 @@ function openModal(id) {
     if (navigator.clipboard) navigator.clipboard.writeText(fakeLink).catch(() => {});
     toast("Link copied to clipboard");
   });
+  document.getElementById("modalMainImg").addEventListener("click", () => openLightbox(document.getElementById("modalMainImg").src, p.name));
   const thumbs = document.getElementById("modalThumbs");
   if (thumbs) {
     const mainImg = document.getElementById("modalMainImg");
@@ -365,6 +498,26 @@ function openModal(id) {
 }
 function closeModal() {
   document.getElementById("modalOverlay").classList.remove("is-open");
+}
+function estimateDelivery() {
+  const d = new Date();
+  let daysToAdd = 4;
+  while (daysToAdd > 0) {
+    d.setDate(d.getDate() + 1);
+    if (d.getDay() !== 0 && d.getDay() !== 6) daysToAdd--;
+  }
+  return d.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+}
+
+/* ---------- lightbox ---------- */
+function openLightbox(src, alt) {
+  const lb = document.getElementById("lightbox");
+  document.getElementById("lightboxImg").src = src;
+  document.getElementById("lightboxImg").alt = alt;
+  lb.classList.add("is-open");
+}
+function closeLightbox() {
+  document.getElementById("lightbox").classList.remove("is-open");
 }
 document.getElementById("modalOverlay").addEventListener("click", (e) => {
   if (e.target.id === "modalOverlay") closeModal();
@@ -519,7 +672,11 @@ function renderCart() {
   if (discount > 0) { discountLine.hidden = false; document.getElementById("cartDiscount").textContent = `-${money(discount)}`; }
   else discountLine.hidden = true;
   document.getElementById("cartShipping").textContent = shipping === 0 ? "Free" : money(shipping) + (giftCost ? ` + ${money(giftCost)} wrap` : "");
-  document.getElementById("cartTotal").textContent = money(total);
+  animateNumber(document.getElementById("cartTotal"), total, money);
+
+  const projectedPts = Math.round(afterDiscount / 10);
+  const loyaltyPreview = document.getElementById("loyaltyPreview");
+  loyaltyPreview.textContent = state.cart.length ? `You'll earn ~${projectedPts} loyalty points on this order` : "";
 
   const remaining = SHIPPING_THRESHOLD - afterDiscount;
   const progressLabel = document.getElementById("shipProgressLabel");
@@ -535,7 +692,7 @@ function renderCart() {
     progressBar.style.width = `${Math.min(100, (afterDiscount / SHIPPING_THRESHOLD) * 100)}%`;
   }
 
-  document.getElementById("loyaltyBadge").textContent = `${state.loyaltyPoints} pts`;
+  animateNumber(document.getElementById("loyaltyBadge"), state.loyaltyPoints, (v) => `${Math.round(v)} pts`);
 }
 
 function openCart() {
@@ -551,7 +708,21 @@ document.getElementById("cartClose").addEventListener("click", closeCart);
 document.getElementById("cartOverlay").addEventListener("click", closeCart);
 document.getElementById("checkoutBtn").addEventListener("click", () => {
   if (state.cart.length === 0) return;
-  toast("Demo checkout — no real order was placed.");
+  const items = state.cart.map((line) => {
+    const p = PRODUCTS.find((x) => x.id === line.id);
+    return { name: p.name, qty: line.qty, price: p.price };
+  });
+  const subtotal = items.reduce((s, it) => s + it.price * it.qty, 0);
+  const discount = state.promo ? Math.round(subtotal * (state.promo.pct / 100)) : 0;
+  const shipping = subtotal - discount >= SHIPPING_THRESHOLD || subtotal === 0 ? 0 : SHIPPING_COST;
+  const total = subtotal - discount + shipping + (state.giftWrap ? GIFT_WRAP_COST : 0);
+  const orderId = "ND-" + Math.floor(100000 + Math.random() * 900000);
+  state.orders.unshift({ orderId, date: new Date(), items, total });
+  state.cart = [];
+  state.promo = null;
+  state.giftWrap = false;
+  renderCart();
+  toast(`Order ${orderId} placed — demo checkout, nothing was actually charged.`, { duration: 4000 });
 });
 document.getElementById("giftWrapCheck").addEventListener("change", (e) => {
   state.giftWrap = e.target.checked;
@@ -573,6 +744,57 @@ document.getElementById("promoBtn").addEventListener("click", () => {
   renderCart();
 });
 
+/* ---------- 12b. order history ---------- */
+function renderOrders() {
+  const list = document.getElementById("ordersList");
+  if (state.orders.length === 0) {
+    list.innerHTML = `<p class="orders-empty">No orders yet this session. Place a demo order from the cart to see it here.</p>`;
+    return;
+  }
+  list.innerHTML = state.orders
+    .map((o) => `
+      <div class="order-card">
+        <span class="order-id">${o.orderId}</span>
+        <p class="order-meta">${o.date.toLocaleString()} · ${o.items.reduce((s, it) => s + it.qty, 0)} item${o.items.reduce((s, it) => s + it.qty, 0) === 1 ? "" : "s"}</p>
+        <p class="order-total">${money(o.total)}</p>
+      </div>`)
+    .join("");
+}
+function openOrders() {
+  renderOrders();
+  document.getElementById("ordersOverlay").classList.add("is-open");
+}
+function closeOrders() {
+  document.getElementById("ordersOverlay").classList.remove("is-open");
+}
+
+/* ---------- 12c. print + copy cart ---------- */
+function printCartSummary() {
+  const area = document.getElementById("printArea");
+  if (state.cart.length === 0) { toast("Your bag is empty — nothing to print"); return; }
+  const rows = state.cart.map((line) => {
+    const p = PRODUCTS.find((x) => x.id === line.id);
+    return `<tr><td>${p.name}</td><td>${line.qty}</td><td>${money(p.price)}</td><td>${money(p.price * line.qty)}</td></tr>`;
+  }).join("");
+  area.innerHTML = `
+    <h2>NODE — Bag summary</h2>
+    <p>${new Date().toLocaleString()}</p>
+    <table><tr><th>Item</th><th>Qty</th><th>Price</th><th>Line total</th></tr>${rows}</table>
+    <p style="margin-top:16px;">Total: ${document.getElementById("cartTotal").textContent}</p>
+  `;
+  window.print();
+}
+function copyCartAsText() {
+  if (state.cart.length === 0) { toast("Your bag is empty — nothing to copy"); return; }
+  const lines = state.cart.map((line) => {
+    const p = PRODUCTS.find((x) => x.id === line.id);
+    return `${p.name} x${line.qty} — ${money(p.price * line.qty)}`;
+  });
+  const text = ["My NODE bag:", ...lines, `Total: ${document.getElementById("cartTotal").textContent}`].join("\n");
+  if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+  toast("Bag copied as text");
+}
+
 /* ---------- 13. wishlist button in nav ---------- */
 document.getElementById("wishlistBtn").addEventListener("click", () => {
   state.filters.wishlistOnly = !state.filters.wishlistOnly;
@@ -586,9 +808,15 @@ function initShopControls() {
   const searchInput = document.getElementById("searchInput");
   const recentBox = document.getElementById("recentSearches");
 
+  let searchDebounce;
   searchInput.addEventListener("input", (e) => {
-    state.search = e.target.value;
-    renderGrid();
+    const value = e.target.value;
+    clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(() => {
+      state.search = value;
+      renderGrid();
+      updateClearFiltersVisibility();
+    }, 220);
   });
   searchInput.addEventListener("focus", () => renderRecentSearches());
   searchInput.addEventListener("blur", () => {
@@ -605,6 +833,7 @@ function initShopControls() {
         searchInput.value = b.dataset.recent;
         state.search = b.dataset.recent;
         renderGrid();
+        updateClearFiltersVisibility();
       });
     });
     recentBox.classList.add("is-open");
@@ -615,13 +844,34 @@ function initShopControls() {
     renderGrid();
   });
 
-  document.querySelectorAll(".chip").forEach((chip) => {
+  document.querySelectorAll(".chip[data-filter]").forEach((chip) => {
     chip.addEventListener("click", () => {
       const key = chip.dataset.filter;
       state.filters[key] = !state.filters[key];
       chip.classList.toggle("is-active", state.filters[key]);
       renderGrid();
+      updateClearFiltersVisibility();
     });
+  });
+
+  function updateClearFiltersVisibility() {
+    const anyActive = state.search.trim() || Object.values(state.filters).some(Boolean);
+    document.getElementById("clearFiltersBtn").hidden = !anyActive;
+  }
+  document.getElementById("clearFiltersBtn").addEventListener("click", () => {
+    state.search = "";
+    searchInput.value = "";
+    state.filters = { newOnly: false, saleOnly: false, wishlistOnly: false };
+    document.querySelectorAll(".chip[data-filter]").forEach((c) => c.classList.remove("is-active"));
+    renderGrid();
+    updateClearFiltersVisibility();
+  });
+
+  document.getElementById("addAllBtn").addEventListener("click", () => {
+    const items = getVisibleProducts();
+    if (items.length === 0) { toast("Nothing to add"); return; }
+    items.forEach((p) => addToCart(p.id));
+    toast(`Added ${items.length} object${items.length === 1 ? "" : "s"} to your bag`);
   });
 
   document.querySelectorAll("#viewToggle button").forEach((btn) => {
@@ -752,7 +1002,11 @@ function initCarousel() {
     dotsEl.querySelectorAll("button").forEach((d, i) => d.classList.toggle("is-active", i === index));
   }
   function go(i) { index = (i + items.length) % items.length; update(); }
-  function resetAutoplay() { clearInterval(timer); timer = setInterval(() => go(index + 1), 5500); }
+  function resetAutoplay() {
+    clearInterval(timer);
+    if (document.hidden) return;
+    timer = setInterval(() => go(index + 1), 5500);
+  }
 
   document.getElementById("carPrev").addEventListener("click", () => { go(index - 1); resetAutoplay(); });
   document.getElementById("carNext").addEventListener("click", () => { go(index + 1); resetAutoplay(); });
@@ -763,6 +1017,10 @@ function initCarousel() {
     addToCart(b.dataset.carouselAdd);
     openCart();
   }));
+  // pause autoplay while hovering, and while the tab is in the background
+  document.getElementById("carousel").addEventListener("mouseenter", () => clearInterval(timer));
+  document.getElementById("carousel").addEventListener("mouseleave", () => resetAutoplay());
+  document.addEventListener("visibilitychange", () => { if (document.hidden) clearInterval(timer); else resetAutoplay(); });
 
   update();
   resetAutoplay();
@@ -829,26 +1087,30 @@ function initDotCanvas() {
 
 /* ---------- 22. cursor dot trail ---------- */
 function initCursorTrail() {
+  if (prefersReducedMotion) return;
   const dot = document.getElementById("cursorDot");
   const ring = document.getElementById("cursorRing");
   let dotX = 0, dotY = 0, ringX = 0, ringY = 0, mouseX = 0, mouseY = 0;
+  let hovering = false;
 
   window.addEventListener("mousemove", (e) => { mouseX = e.clientX; mouseY = e.clientY; });
+  // Event delegation so hover-scale works on cards, buttons, and links that
+  // get created dynamically after this runs (product grid, cart, modal, etc.)
+  document.addEventListener("mouseover", (e) => {
+    hovering = !!e.target.closest("a, button, .card");
+  });
 
   function loop() {
     dotX += (mouseX - dotX) * 0.35;
     dotY += (mouseY - dotY) * 0.35;
     ringX += (mouseX - ringX) * 0.14;
     ringY += (mouseY - ringY) * 0.14;
-    dot.style.transform = `translate(${dotX}px, ${dotY}px) translate(-50%,-50%)`;
-    ring.style.transform = `translate(${ringX}px, ${ringY}px) translate(-50%,-50%)`;
+    const scale = hovering ? " scale(1.6)" : "";
+    dot.style.transform = `translate(${dotX}px, ${dotY}px) translate(-50%,-50%)${scale}`;
+    ring.style.transform = `translate(${ringX}px, ${ringY}px) translate(-50%,-50%)${scale}`;
     requestAnimationFrame(loop);
   }
   requestAnimationFrame(loop);
-
-  document.querySelectorAll("a, button").forEach((el) => {
-    el.addEventListener("mouseenter", () => ring.style.transform += " scale(1.6)");
-  });
 }
 
 /* ---------- 23. ticker / dynamic info bar ---------- */
@@ -885,10 +1147,10 @@ function initTicker() {
     }, 250);
   }
   show(0);
-  setInterval(() => { slideIndex++; show(slideIndex); }, 4500);
+  setInterval(() => { if (!document.hidden) { slideIndex++; show(slideIndex); } }, 4500);
   setInterval(() => {
     // keep countdown fresh if it's currently displayed
-    if (messageFor(slideIndex).startsWith("Flash sale")) {
+    if (!document.hidden && messageFor(slideIndex).startsWith("Flash sale")) {
       msgEl.textContent = messageFor(slideIndex);
     }
   }, 1000);
@@ -914,12 +1176,21 @@ function initCurrency() {
   });
 }
 
-/* ---------- 26. font-size (zoom) toggle ---------- */
+/* ---------- 26. font-size toggle (zoom, with a fallback for Firefox/Safari) ---------- */
 function initFontSize() {
   const zoomMap = { sm: "0.9", md: "1", lg: "1.15" };
+  const remMap = { sm: "14px", md: "16px", lg: "18px" };
+  const supportsZoom = "zoom" in document.body.style;
   document.querySelectorAll(".fs-group button").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.body.style.zoom = zoomMap[btn.dataset.fs];
+      if (supportsZoom) {
+        document.body.style.zoom = zoomMap[btn.dataset.fs];
+      } else {
+        // Firefox/Safari don't support CSS zoom — approximate the effect
+        // by scaling the root font size instead, since most of the
+        // layout is sized in px relative to it.
+        document.documentElement.style.fontSize = remMap[btn.dataset.fs];
+      }
       document.querySelectorAll(".fs-group button").forEach((b) => b.classList.remove("is-active"));
       btn.classList.add("is-active");
     });
@@ -938,9 +1209,108 @@ function initNewsletter() {
   });
 }
 
+/* ---------- 29. scroll progress bar + back to top ---------- */
+function initScrollProgress() {
+  const bar = document.getElementById("scrollProgress");
+  const backToTop = document.getElementById("backToTop");
+  window.addEventListener("scroll", () => {
+    const scrolled = window.scrollY;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = `${max > 0 ? (scrolled / max) * 100 : 0}%`;
+    backToTop.hidden = scrolled < 500;
+    backToTop.classList.toggle("is-visible", scrolled >= 500);
+  });
+  backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+}
+
+/* ---------- 30. compare tool wiring ---------- */
+function initCompare() {
+  document.getElementById("compareViewBtn").addEventListener("click", openComparePanel);
+  document.getElementById("compareClearBtn").addEventListener("click", () => {
+    state.compare.clear();
+    renderGrid();
+    renderCompareBar();
+  });
+  document.getElementById("compareOverlay").addEventListener("click", (e) => {
+    if (e.target.id === "compareOverlay") closeComparePanel();
+  });
+  document.getElementById("compareToggleBtn").addEventListener("click", () => {
+    if (state.compare.size === 0) { toast("Pick a couple of objects with the ＋ button first"); return; }
+    openComparePanel();
+  });
+}
+
+/* ---------- 31. lightbox wiring ---------- */
+function initLightbox() {
+  document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+  document.getElementById("lightbox").addEventListener("click", (e) => {
+    if (e.target.id === "lightbox") closeLightbox();
+  });
+}
+
+/* ---------- 32. order history wiring ---------- */
+function initOrders() {
+  document.getElementById("ordersBtn").addEventListener("click", openOrders);
+  document.getElementById("ordersClose").addEventListener("click", closeOrders);
+  document.getElementById("ordersOverlay").addEventListener("click", (e) => {
+    if (e.target.id === "ordersOverlay") closeOrders();
+  });
+}
+
+/* ---------- 33. print / copy cart / share wishlist buttons ---------- */
+function initCartUtilities() {
+  document.getElementById("printCartBtn").addEventListener("click", printCartSummary);
+  document.getElementById("copyCartBtn").addEventListener("click", copyCartAsText);
+  document.getElementById("shareWishlistBtn").addEventListener("click", () => {
+    if (state.wishlist.size === 0) { toast("Your wishlist is empty"); return; }
+    const lines = Array.from(state.wishlist).map((id) => {
+      const p = PRODUCTS.find((x) => x.id === id);
+      return `${p.name} — ${money(p.price)}`;
+    });
+    const text = ["My NODE wishlist:", ...lines].join("\n");
+    if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+    toast("Wishlist copied as text");
+  });
+}
+
+/* ---------- 34. keyboard shortcuts: 1-6 categories, Ctrl/Cmd+K & / to search ---------- */
+function initGlobalShortcuts() {
+  const catKeys = ["all", "audio", "wearable", "smart", "lighting", "seating", "surfaces"];
+  document.addEventListener("keydown", (e) => {
+    const typing = ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName);
+
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+      document.getElementById("searchInput").focus();
+      return;
+    }
+    if (e.key === "/" && !typing) {
+      e.preventDefault();
+      document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+      document.getElementById("searchInput").focus();
+      return;
+    }
+    if (typing) return;
+    if (/^[1-6]$/.test(e.key)) {
+      const cat = catKeys[Number(e.key)];
+      if (!cat) return;
+      state.activeCat = cat;
+      renderTOC();
+      renderGrid();
+      document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+    }
+  });
+}
+
+/* ---------- 35. keep sale countdowns + ticker fresh every second ---------- */
+function initLiveCountdowns() {
+  setInterval(() => { if (!document.hidden) updateSaleCountdowns(); }, 1000);
+}
+
 /* ---------- 28. init ---------- */
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") { closeModal(); closeCart(); }
+  if (e.key === "Escape") { closeModal(); closeCart(); closeComparePanel(); closeLightbox(); closeOrders(); }
 });
 
 renderTOC();
@@ -960,5 +1330,12 @@ initTheme();
 initCurrency();
 initFontSize();
 initNewsletter();
+initScrollProgress();
+initCompare();
+initLightbox();
+initOrders();
+initCartUtilities();
+initGlobalShortcuts();
+initLiveCountdowns();
 document.querySelectorAll(".about-card").forEach((el) => el.setAttribute("data-reveal", ""));
 observeReveal();
